@@ -1,0 +1,23 @@
+{
+    "name": "pire-theme",
+    "displayName": "Pire Theme",
+    "description": "A VS Code theme based on the vim-pire colorscheme.",
+    "version": "0.1.0",
+    "publisher": "notxkcd",
+    "author": "Mohammed Shahid",
+    "engines": {
+        "vscode": "^1.70.0"
+    },
+    "categories": [
+        "Themes"
+    ],
+    "contributes": {
+        "themes": [
+            {
+                "label": "Pire",
+                "uiTheme": "vs-dark",
+                "path": "./themes/pire.json"
+            }
+        ]
+    }
+}
